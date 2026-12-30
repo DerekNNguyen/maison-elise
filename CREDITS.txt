@@ -1,0 +1,14 @@
+PHOTO CREDITS
+Unsplash License: https://unsplash.com/license
+
+assets/images/hero.jpg: Tommaso Ubezio - https://unsplash.com/photos/a-fine-dining-dish-with-wine-in-dim-light-viq1MahJTp8
+assets/images/plate.jpg: Tommaso Ubezio - https://unsplash.com/photos/a-beautifully-plated-dish-with-elegant-cutlery-vpkQW7kB8IY
+assets/images/craft.jpg: Tommaso Ubezio - https://unsplash.com/photos/chef-presenting-a-beautifully-plated-dish-QuFOw-TjqGU
+assets/images/host.jpg: Jose Marroquin - https://unsplash.com/photos/elegant-table-setting-with-candles-and-teacups-o9qZRZbdHow
+assets/images/serve.jpg: Tommaso Ubezio - https://unsplash.com/photos/chef-presents-a-beautiful-plate-of-food-9gjfxULJZOk
+assets/images/room.jpg: R. G - https://unsplash.com/photos/elegant-restaurant-dining-room-with-forest-view-and-decorative-chandelier-mfnjX9SIOSU
+assets/images/candle.jpg: Brunxs - https://unsplash.com/photos/candlelit-dining-table-with-wine-glasses-and-white-calla-lilies-5PNmURC73JQ
+assets/images/detail.jpg: Peter Muniz - https://unsplash.com/photos/dining-table-set-in-restaurant-_j7dWgwhkPI
+assets/images/evening.jpg: Yimeng Zhao - https://unsplash.com/photos/a-table-set-for-dinner-with-a-lit-candle-O0toycp-Vd0
+assets/images/table.jpg: Caroline Hernandez - https://unsplash.com/photos/a-table-set-for-a-formal-dinner-with-a-lit-candle-Ro_TUH1cgA8
+assets/images/chef.jpg: Tommaso Ubezio - https://unsplash.com/photos/a-chef-presents-a-beautifully-plated-dish-6jVutqtcgQs
